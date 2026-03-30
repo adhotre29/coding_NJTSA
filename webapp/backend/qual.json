@@ -1,0 +1,81 @@
+{
+"Computer Network Architect":[
+    "Critical Thinking",
+    "Organizational Skills",
+    "Active Listening",
+    "Problem Solving",
+    "Cooperation",
+    "Persistance",
+    "Time Management"
+],
+
+"Data Scientist":[
+    "Critical Thinking",
+    "Problem Solving",
+    "Curiosity",
+    "Creativity",
+    "Tenacity/Grit",
+    "Collaboration",
+    "Ethics/Integrity"
+],
+
+"Environmental Scientist":[
+    "Reading Comprehension",
+    "Problem Solving",
+    "Active Listening",
+    "Activity Coordination",
+    "Decision Making",
+    "Learning",
+    "Critical Thinking"
+],
+
+"Epidemiologist":[
+    "Analytical Thinking",
+    "Ethics/Integrity",
+    "Cooperation",
+    "Attention to detail",
+    "Leadership",
+    "Taking initiative",
+    "Independence"
+],
+
+"Physicist":[
+    "Reading Comprehension",
+    "Analytical Thinking",
+    "Taking initiative",
+    "Attention to detail",
+    "Innovation",
+    "Ethics/Integrity",
+    "Persistance"
+],
+
+"Statistician":[
+    "Analytical Thinking",
+    "Attention to detail",
+    "Ethics/Integrity",
+    "Cooperation",
+    "Initiative",
+    "Innovation",
+    "Dependabilty"
+],
+
+"Actuary ":[
+    "Analytical Thinking",
+    "Attention to detail",
+    "Ethics/Integrity",
+    "Taking initiative",
+    "Flexibility",
+    "Dependabilty",
+    "Persistance"
+],
+
+"Software Developer":[
+    "Problem Solving",
+    "Effective Communication",
+    "Time Management",
+    "Cooperation",
+    "Creativity",
+    "Attention to detail",
+    "Flexibility"
+]
+}

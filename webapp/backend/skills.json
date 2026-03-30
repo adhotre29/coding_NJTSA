@@ -1,0 +1,81 @@
+{
+"Computer Network Architect" : [
+    "Computers and Electronics",
+    "Technology and Engineering",
+    "Fluency in English",
+    "Telecommunications",
+    "Design Techniques",
+    "Mathematics",
+    "Programming"
+],
+
+"Data Scientist" : [
+    "Programming",
+    "Mathematics",
+    "Machine Learning/Deep Learning",
+    "Data Architecture and Visualization",
+    "Statistical Analysis",
+    "Cloud and Big Data Technologies",
+    "Data Wrangling/Preprocessing"
+],
+
+"Environmental Scientist":[
+    "Fluency in English",
+    "Biological Concepts",
+    "Customer Service",
+    "Law and Government",
+    "Chemistry Concepts",
+    "Writing",
+    "Effective Communication"
+],
+
+"Epidemiologist" : [
+    "Mathematics",
+    "Biological Concepts",
+    "Medicine and Dentistry",
+    "Fluency in English",
+    "Management/Administration",
+    "Psychology",
+    "Computers and Electronics"
+],
+
+"Physicist":[
+    "Physics",
+    "Mathematics",
+    "Technology and Engineering",
+    "Computers and Electronics",
+    "Fluency in English",
+    "Chemistry Concepts",
+    "Management/Administration"
+],
+
+"Statistician":[
+    "Mathematics",
+    "Fluency in English",
+    "Computers and Electronics",
+    "Education and Training",
+    "Scientific Principles",
+    "Statistical Analysis",
+    "Programming"
+],
+
+"Actuary":[
+    "Mathematics",
+    "Computers and Electronics",
+    "Accounting and Economics",
+    "Fluency in English",
+    "Law and Government",
+    "Management/Administration",
+    "Statistical Analysis"
+],
+
+"Software Developer": [
+    "Programming",
+    "Data Structures and Algorithms",
+    "Networking Basics",
+    "Encryption/Cryptography",
+    "Database Managment",
+    "Web Development Skills",
+    "Testing and Debugging Skills"
+]
+}
