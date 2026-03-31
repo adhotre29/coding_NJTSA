@@ -77,5 +77,56 @@
     "Database Managment",
     "Web Development Skills",
     "Mathematics"
+],
+
+"Aerospace Engineer":[
+    "Mathematics",
+    "Computers and Electronics",
+    "Materials Science",
+    "Technology and Engineering",
+    "Computers and Electronics",
+    "Programming",
+    "Physics"
+],
+
+"Biomedical Engineer":[
+    "Biological Concepts",
+    "Mathematics",
+    "Technology and Engineering",
+    "Physics",
+    "Chemistry Concepts",
+    "Medicine",
+    "Computers and Electronics"
+],
+
+"Chemical Engineer":[
+    "Chemistry Concepts",
+    "Technology and Engineering",
+    "Physics",
+    "Scientific Principles",
+    "Computers and Electronics",
+    "Mathematics",
+    "Process Engineering"
+],
+
+"Computer Hardware Engineer":[
+    "Computers and Electronics",
+    "Engineering and Technology",
+    "Circuit Desgin",
+    "Design Techniques",
+    "Mathematics",
+    "Programming",
+    "Process Engineering"
+],
+
+"Mechanical Engineer":[
+    "Physics",
+    "Mathematics",
+    "Mechanical Systems",
+    "Mechanical Systems",
+    "Technology and Engineering",
+    "Materials Science",
+    "Computers and Electronics",
+    "Design Techniques"
 ]
 }
