@@ -6,8 +6,12 @@ import json
 app = Flask(__name__)
 
 @app.route("/")
-def index():
-    return render_template('index.html')
+def intro():
+    return render_template('intro.html')
+
+@app.route("/quiz/")
+def quiz():
+    return render_template('quiz.html')
 
 with open("descriptions.json", "r") as file:
     desc = json.load(file)

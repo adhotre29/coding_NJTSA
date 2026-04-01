@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homepage</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+        background-color: #121212;
+        color: #e0e0e0;
+    }
+    .custom-btn {
+        transition: all 0.3s ease;
+        transform: translateY(0);
+        width: 180px;
+    }
+    .custom-btn:hover {
+        background-color: #198754;
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .nav-btn {
+        margin-left: 10px;
+        transition: all 0.25s ease;
+    }
+    .nav-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header {
+        background-color: #1f1f1f;
+    }
+    footer {
+        background-color: #1f1f1f;
+    }
+    .image-placeholder {
+        width:100%;
+        height: 250px;
+        background-color: #2c2c2c;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #888;
+        border-radius: 10px;
+    }
+    </style>
+    
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <header class="text-white py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="mb-0">Career Quiz</h1>
+                <p class="lead mb-0">Find your perfect Career!</p>
+            </div>
+
+    
+            <div>
+                <a href="/" class="btn btn-light nav-btn">Home</a>
+                <a href="/quiz" class="btn btn-light nav-btn">Test</a>
+                <a href="#" class="btn btn-light nav-btn">Careers</a>
+            </div>
+        </div>
+    </header>
+
+  
+    <main class="flex-fill d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 style="font-size: 65px; " class="mb-3">Take the Career Quiz</h1>
+                    <p>
+                    The program will recommend your best-fit majors that match your skills
+                    </p>
+
+                    <a href="/quiz" class="btn btn-success btn-lg custom-btn mt-3">
+                    Take quiz
+                    </a>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="image-placeholder">
+                        Image placeholder
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-auto">
+    <p class="mb-0">Our website</p>
+  </footer>
+
+  <!-- Bootstrap JS (optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

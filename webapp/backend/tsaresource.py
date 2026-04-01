@@ -17,11 +17,11 @@ s1 = []
 for x in skills:
     for i in skills[x]:
         if i not in s1: s1.append(i)
-
+print(s)
 for i in s:
-    print('<div class="col"><button type=button class="btn btn-primary" onclick=\'change_data(0,"'+i+'")\'>'+i+'</button></div>')
-for i in s1:
-    print('<div class="col"><button type=button class="btn btn-primary" onclick=\'change_data(1,"'+i+'")\'>'+i+'</button></div>')
+    print('<div class="col"><button type=button class="btn btn-primary" onclick=\'change_data(this, 0,"'+i+'")\'>'+i+'</button></div>')
+#for i in s1:
+#    print('<div class="col"><button type=button class="btn btn-primary" onclick=\'change_data(1,"'+i+'")\'>'+i+'</button></div>')
 # Generate random fake "user inputs", can be discarded once user input is working
 l1 = []
 l2 = []
