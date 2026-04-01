@@ -20,9 +20,16 @@ with open("descriptions.json", "r") as file:
 def res():
     print("Req skills: "+request.form['skills'])
     print("Req quAL: " + request.form['qual'])
-    jobs_rank = ranked.rank(request.form['skills'].split(','), request.form['qual'].split(','))
-    final = dict()
-    for indx,i in enumerate(jobs_rank):
-        if indx < 6: final[i]=desc[i]
-        else: break
-    return render_template('results.html', res=final)
+    l1 = request.form['skills'].split(','); l2 = request.form['qual'].split(',')
+    if(len(l1) >= 3 and len(l2) >= 3): 
+        jobs_rank = ranked.rank(l1, l2)
+        final = dict()
+        for indx,i in enumerate(jobs_rank):
+            if indx < 6: final[i]=desc[i]
+            else: break
+        return render_template('results.html', res=final)
+    else: return render_template('results.html', res="hello")
+
+@app.route("/info/")
+def info():
+    return render_template('info.html', inf=desc)
