@@ -11,6 +11,10 @@
         function change_data(obj, oper_type, val) {
             if (oper_type == 0) {
                 var skills = document.getElementById('skills');
+                
+                obj.classList.toggle("btn-outline-primary");
+                obj.classList.toggle("btn-primary");
+                
                 console.log("obj" + obj)
                 if (skills.value.includes(val)) {
                     obj.class = "btn btn-outline-primary";
@@ -25,7 +29,13 @@
 
             else {
                 var qual = document.getElementById('qual');
-                if (qual.value.includes(val)) qual.value = qual.value.replace(val + ',', "");
+                
+                obj.classList.toggle("btn-outline-primary");
+                obj.classList.toggle("btn-primary");
+                
+                if (qual.value.includes(val)) {
+                    qual.value = qual.value.replace(val + ',', "");
+                }
                 else qual.value += val + ',';
                 console.log("Quals: " + qual.value)
             }
