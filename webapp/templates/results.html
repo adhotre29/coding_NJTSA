@@ -11,16 +11,6 @@
         background-color: #121212;
         color: #e0e0e0;
     }
-    .custom-btn {
-        transition: all 0.3s ease;
-        transform: translateY(0);
-        width: 180px;
-    }
-    .custom-btn:hover {
-        background-color: #198754;
-        transform: translateY(-5px) scale(1.05);
-        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-    }
     .nav-btn {
         margin-left: 10px;
         transition: all 0.25s ease;
@@ -45,11 +35,11 @@
         <div class="container d-flex justify-content-between align-items-center">
             <div>
                 <h1 class="mb-0">STEM Career Quiz</h1>
-                <p class="lead mb-0">Find your perfect Career!</p>
+                <p class="lead mb-0">Find your perfect career!</p>
             </div>
             <div>
                 <a href="/" class="btn btn-light nav-btn">Home</a>
-                <a href="/quiz" class="btn btn-light nav-btn">Test</a>
+                <a href="/quiz" class="btn btn-light nav-btn">Quiz</a>
                 <a href="/info" class="btn btn-light nav-btn">Careers</a>
             </div>
         </div>
@@ -60,18 +50,21 @@
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-<h1 class="display-6">Your Results:</h1>
+
+<div style="padding: 35px;">
+        <h1 class="display-6">Your Results:</h1>
+
 <ul>
 {%if res == "hello"%}
         <p> Please select at least three soft skills and three technical skills in order to get accurate results.</p>
 {%else%}
+        <h5 class="display-17">Top career matches based on your selected traits:</h5>
         {% for r in res %}
-        <li>{{r}} -- {{res[r]}}</li>
+        <li><u><b>{{r}}</u></b>: {{res[r]}}</li>
         {%endfor %}
 {%endif%}
 </ul>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-                    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-                    crossorigin="anonymous"></script>
+</div>
+
 </body>
 </html>
