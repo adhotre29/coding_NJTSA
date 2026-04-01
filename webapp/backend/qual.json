@@ -5,7 +5,7 @@
     "Active Listening",
     "Problem Solving",
     "Cooperation",
-    "Persistance",
+    "Persistence",
     "Time Management"
 ],
 
@@ -46,7 +46,7 @@
     "Attention to detail",
     "Innovation",
     "Ethics/Integrity",
-    "Persistance"
+    "Persistence"
 ],
 
 "Statistician":[
@@ -56,7 +56,7 @@
     "Cooperation",
     "Taking initiative",
     "Innovation",
-    "Dependabilty"
+    "Dependability"
 ],
 
 "Actuary ":[
@@ -65,8 +65,8 @@
     "Ethics/Integrity",
     "Taking initiative",
     "Flexibility",
-    "Dependabilty",
-    "Persistance"
+    "Dependability",
+    "Persistence"
 ],
 
 "Software Developer":[
@@ -79,94 +79,14 @@
     "Flexibility"
 ],
     
-"Computer Network Architect" : [
-    "Computers and Electronics",
-    "Technology and Engineering",
-    "Fluency in English",
-    "Telecommunications",
-    "Design Techniques",
-    "Mathematics",
-    "Programming"
-],
-
-"Data Scientist" : [
-    "Programming",
-    "Mathematics",
-    "Machine Learning/Deep Learning",
-    "Data Architecture and Visualization",
-    "Statistical Analysis",
-    "Cloud and Big Data Technologies",
-    "Data Wrangling/Preprocessing"
-],
-
-"Environmental Scientist":[
-    "Fluency in English",
-    "Biological Concepts",
-    "Customer Service",
-    "Law and Government",
-    "Chemistry Concepts",
-    "Writing",
-    "Effective Communication"
-],
-
-"Epidemiologist" : [
-    "Mathematics",
-    "Biological Concepts",
-    "Medicine and Dentistry",
-    "Fluency in English",
-    "Management/Administration",
-    "Psychology",
-    "Computers and Electronics"
-],
-
-"Physicist":[
-    "Physics",
-    "Mathematics",
-    "Technology and Engineering",
-    "Computers and Electronics",
-    "Fluency in English",
-    "Chemistry Concepts",
-    "Management/Administration"
-],
-
-"Statistician":[
-    "Mathematics",
-    "Fluency in English",
-    "Computers and Electronics",
-    "Education and Training",
-    "Scientific Principles",
-    "Statistical Analysis",
-    "Programming"
-],
-
-"Actuary":[
-    "Mathematics",
-    "Computers and Electronics",
-    "Accounting and Economics",
-    "Fluency in English",
-    "Law and Government",
-    "Management/Administration",
-    "Statistical Analysis"
-],
-
-"Software Developer": [
-    "Programming",
-    "Data Structures and Algorithms",
-    "Networking Basics",
-    "Encryption/Cryptography",
-    "Database Managment",
-    "Web Development Skills",
-    "Mathematics"
-],
-
 "Aerospace Engineer":[
-    "Computers and Electronics",
-    "CAD",
-    "Mathematics",
+    "Innovation",
+    "Attention to detail",
+    "Ethics/Integrity",
     "Analytical Thinking",
     "Creativity",
-    "Teamwork",
-    "Physics Knowledge"
+    "Collaboration",
+    "Problem Solving"
 ],
 
 "Biomedical Engineer":[
@@ -174,9 +94,9 @@
     "Problem Solving",
     "Empathy",
     "Attention to Detail",
-    "Teamwork",
+    "Collaboration",
     "Biology Knowledge",
-    "Technology Skills"
+    "Ethics/Integrity"
 ],
     
 "Chemical Engineer":[
@@ -184,9 +104,9 @@
     "Problem Solving",
     "Attention to Detail",
     "Safety Awareness",
-    "Teamwork",
-    "Chemistry Knowledge",
-    "Mathematics"
+    "Collaboration",
+    "Learning",
+    "Innovation"
 ],
 
 "Computer Hardware Engineer":[
@@ -195,8 +115,8 @@
     "Attention to Detail",
     "Creativity",
     "Persistence",
-    "Electronics Knowledge",
-    "Technical Skills"
+    "Innovation",
+    "Problem Solving"
 ],
 
 "Mechanical Engineer":[
@@ -204,9 +124,9 @@
     "Analytical Thinking",
     "Creativity",
     "Attention to Detail",
-    "Teamwork",
-    "Physics Knowledge",
-    "Engineering Principles"
+    "Collaboration",
+    "Innovation",
+    "Problem Solving"
 ]
 
 }
