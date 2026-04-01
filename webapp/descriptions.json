@@ -1,15 +1,15 @@
 {
-    "Aerospace Engineer":"they do space stuff",
-    "Biomedical Engineer":"they do medical stuff",
-    "Chemical Engineer":"they do chemical stuff",
-    "Computer Hardware Engineer":"they do computer hardware stuff",
-    "Computer Network Architect":"they do computer network stuff",
-    "Data Scientist":"they do data science stuff",
-    "Environmental Scientist":"they do environmental stuff",
-    "Epidemiologist":"they do epidemiology stuff",
-    "Mechanical Engineer":"they do mechanical stuff",
-    "Physicist":"they do physics stuff",
-    "Software Developer":"they do software development stuff",
-    "Statistician":"they do statistics stuff",
-    "Actuary":"they do actuarial stuff"
+    "Aerospace Engineer":"Aerospace Engineers are involved with the design, development, and maintenance of aircraft, spacecraft, and other related systems for flight. They also conduct research to identify areas of improvement within systems collaborating with professionals and manufacturing teams to ensure efficient and quality designs.",
+    "Biomedical Engineer":"Biomedical Engineers design and develop medical devices and equipment, conducting reaserch on biological systems and collaborating with Healthcare Professionals. They maintain and troubleshoot issues with medical equipment ensuring they are up to regulatory standards and are safe to use.",
+    "Chemical Engineer":"Chemical Engineers design and develop solutions to solve or optimize manufacturing processes. They research solutions using simulation tools to study the behavior of chemical reactions, new materials, and other chemistry based solutions for product quality.",
+    "Computer Hardware Engineer":"Computer Hardware Engineers design and develop innovative physical systems for applications. They design hardware such as cpus, memory, motherboards, and gpus in computers. They work to design and produce reliable hardware components that match the specifications and optimizations it needs to meet.",
+    "Computer Network Architect":"Computer Network Architects design layouts or create plans for information communication networks for an organization's requirements. They are also in charge of managing the network to upgrade it and improve over time.",
+    "Data Scientist":"Data Scientists gather large amounts of data from various sources using tools to anaylze it to find patterns or other useful information. They develop algorithms and visual software to present findings or use findings in machine learning. Data scientists present data to areas such as business which need it for marketing, sales, and user engagement.",
+    "Environmental Scientist":"Environmental Scientists conduct research on enviroments and their systems to develop solutions to environmental problems. They collect samples and conduct surveys to collect data on various changes in the environment to identify dangerous hazards thaat need to be addressed and present them to higher bodies which use them to protect natural habitats or regulate human activity. ",
+    "Epidemiologist":"Epidemiologists study factors that affect the spread of disease and injury amongst large populations. Instead of focusing on individuals, they look at large groups (including populations) in order to find patterns throughout their data. They try to determine the cause of diseases and how they can be prevented, promoting public health.",
+    "Mechanical Engineer":"Mechanical Engineers use engineering principles and problem solving skills in order to solve everyday problems. They design, build, and manufacture products, and analyze their work while referring to scientific principles to critique designs.",
+    "Physicist":"Physicists study theoretical principles of science including motion and interactions in matter. They explore laws based on these topics and perform experiments using a variety of tools, including particle accelerators and electron microscopes. Physicists also perform research to learn more about scientific concepts and develop various kinds of research equipment.",
+    "Software Developer":"Software Developers create computer programs using software in order to solve problems and meet user needs. They write code and create diagrams and models to help with designing the programs and applications.",
+    "Statistician":"Statisticians interpret and analyze numerical data using mathematical or statistical theories in order to provide useful data. They collect this data by surveys, experiments, or polls and report conclusions based on their findings.",
+    "Actuary":"Actuaries use mathematics, data, and statistics to analyze and determine financial risk for companies and businesses. They try to find ways to minimize financial damage to a particular party if future events could lead to it."
 }
