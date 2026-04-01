@@ -11,6 +11,10 @@
         function change_data(obj, oper_type, val) {
             if (oper_type == 0) {
                 var skills = document.getElementById('skills');
+                
+                obj.classList.toggle("btn-outline-primary");
+                obj.classList.toggle("btn-primary");
+                
                 console.log("obj" + obj)
                 if (skills.value.includes(val)) {
                     obj.class = "btn btn-outline-primary";
@@ -25,11 +29,18 @@
 
             else {
                 var qual = document.getElementById('qual');
-                if (qual.value.includes(val)) qual.value = qual.value.replace(val + ',', "");
+                obj.classList.toggle("btn-outline-primary");
+                obj.classList.toggle("btn-primary");
+                
+                if (qual.value.includes(val)) {
+                    qual.value = qual.value.replace(val + ',', "");
+                }
                 else qual.value += val + ',';
                 console.log("Quals: " + qual.value)
             }
         }
+    </script>
+</head>
     </script>
 </head>
 
@@ -56,29 +67,29 @@
             <div class="row">
 <div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Collaboration")'>Collaboration</button></div>
 <div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Ethics/Integrity")'>Ethics/Integrity</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Reading Comprehension")'>Reading Comprehension</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Activity Coordination")'>Activity Coordination</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Decision Making")'>Decision Making</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Reading Comprehension")'>Reading Comprehension</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Activity Coordination")'>Activity Coordination</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Decision Making")'>Decision Making</button></div>
             </div>
             <div class="row">
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Learning")'>Learning</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Analytical Thinking")'>Analytical Thinking</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Attention to detail")'>Attention to detail</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Leadership")'>Leadership</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Taking initiative")'>Taking initiative</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Learning")'>Learning</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Analytical Thinking")'>Analytical Thinking</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Attention to detail")'>Attention to detail</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Leadership")'>Leadership</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Taking initiative")'>Taking initiative</button></div>
             </div>
             <div class="row">
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Independence")'>Independence</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Innovation")'>Innovation</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Dependability")'>Dependability</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Flexibility")'>Flexibility</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Effective Communication")'>Effective Communication</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Independence")'>Independence</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Innovation")'>Innovation</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Dependability")'>Dependability</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Flexibility")'>Flexibility</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Effective Communication")'>Effective Communication</button></div>
             </div>
             <div class="row">
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Empathy")'>Empathy</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Attention to Detail")'>Attention to Detail</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Biology Knowledge")'>Biology Knowledge</button></div>
-<div class="col"><button type=button class="btn btn-primary" onclick='change_data(this, 0,"Safety Awareness")'>Safety Awareness</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Empathy")'>Empathy</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Attention to Detail")'>Attention to Detail</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Biology Knowledge")'>Biology Knowledge</button></div>
+<div class="col"><button type=button class="btn btn-outline-primary" onclick='change_data(this, 0,"Safety Awareness")'>Safety Awareness</button></div>
             </div>
             <hr/>
             <h1 class="display-6">Select your Technical Skills</h1>
