@@ -60,7 +60,17 @@
 {%else%}
         <h5 class="display-17">Top career matches based on your selected traits:</h5>
         {% for r in res %}
-        <li><u><b>{{r}}</u></b>: {{res[r]}}</li>
+        <details>
+            <summary><u><b>{{r}}</u></b></summary>
+            <li><b>Description: </b>{{res[r]}}</li>
+            <li><b>High School Courses: </b>{{path[r][0]}}</li>
+            <li><b>Extracurricular Activities: </b>{{path[r][1]}}</li>
+            <li><b>Entry-Level Jobs: </b>{{path[r][2]}}</li>
+            <li><b>Certification/Post Secondary Education: </b></li>
+            {%for i in range(3,6)%}
+                <li>{{path[r][i]}}</li>
+            {%endfor%}
+        </details>
         {%endfor %}
 {%endif%}
 </ul>

@@ -1,0 +1,107 @@
+{
+    "Aerospace Engineer":[
+        "High school students should make sure to take advanced (AP, IB, BC) math and science courses, being extremely useful and serving as building blocks for aerospace engineering skills. Skills like Calculus and Statistics would be helpful for math, while Physics, Chemistry, and Biology would be important for sciences courses as well. Engineering courses to boost knowledge in concepts like CAD, and computer science such as AP Computer Science would be beneficial as well.",
+        "Students are encouraged to join summer programs such as NASA’s High School Aerospace Scholars. They should also consider joining robotics competitions (such as FIRST Tech) or model rocketry to develop engineering skills.",
+        "Junior Cost Analyst, Associate Electrical Engineer, Threat Analysis Engineer",
+        "https://www.bpelsg.ca.gov/applicants/appintrope.shtml",
+        "https://www.incose.org/certification/",
+        "https://www.faa.gov/aircraft/air_cert/airworthiness_certification"
+
+    ],
+    "Chemical Engineer":[
+        "High school students prioritize advanced mathematics and chemistry courses as the bases for a chemistry major. Analytical problem solving and other mathematical skills are important for a foundation in chemical sciences. Engineering courses are also highly beneficial teaching you necessary concepts and skills for chemical engineering.",
+        "Students are encouraged to join afterschool chemistry, science, or other STEM clubs that participate in competitions. Summer activities include research programs hosted by colleges.",
+        "Process Engineer, Reliability Engineer, Project Engineer",
+        "https://www.aiche.org/ccps/community/technological-communities/safety-and-chemical-engineering-education-sache",
+        "https://www.bpelsg.ca.gov/applicants/appintrope.shtml",
+        "https://asq.org/quality-resources/sixsigma/belts-executives-champions"
+    ],
+    "Biomedical Engineer":[
+        "High school students should prioritize advanced AP science courses in Biology, Chemistry, and Physics as they are foundational to the field. Physics C: Mechanics, Physics C: Electricity and Magnetism, AP chemistry or AP biology classes should be within the students curriculum. Engineering courses such as AP Computer Science as electives are beneficial skills for the subject.",
+        "Students are encouraged to join summer biomedical engineering programs hosted by colleges for hands-on or learning experiences such as Johns Hopkins ISPEED. Other extracurricular activities include afterschool clubs or other opportunities for experience in the field.",
+        "Clinical Engineer, Quality Engineer, R&D Engineer",
+        "https://aami.org/certifications/cbet/",
+        "https://www.onetonline.org/link/certinfo/10878-B",
+        "https://rsti-training.com/courses/aci-certification-for-radiological-equipment-specialist-cres-pretesting-course/"
+    ],
+    "Computer Hardware Engineer":[
+        "Advanced mathematics and physics courses are crucial for the career. Advance placement classes such as AP Calculus BC should be the end goal of the students' math selections and AP Physics C Electricity & Magnetism is extremely important. Engineering electives that focus in electrical engineering or computer science should also be considered in class selection.",
+        "Students should attend various coding clubs and hackathons, similar to software developers, join robotics groups/teams, and seek STEM internships. These internships, in addition to co-op programs, research opportunities, and hardware projects would help students gain important experience in this engineering field.",
+        "Junior Hardware Engineer, Hardware Test Engineer, Hardware Design Engineer",
+        "https://www.bpelsg.ca.gov/applicants/eit_lsitapp.shtml",
+        "https://www.ni.com/en/shop/services/education-services/certification-program.html",
+        "https://www.comptia.org/en-us/certifications/a/"
+    ],
+    "Computer Network Architect":[
+        "High school students should prioritize a strong foundation in mathematics prioritizing subjects within Algebra 2, Precalculus/Calculus courses, and Statistics classes. Students should also have a strong basis in computer science, so taking courses such as AP Computer Science would be ideal.",
+        "Students are recommended to enter clubs that include code-based competitions or design competitions such as Robotics club Students can participate in programming projects or take online courses to further expand their knowledge.",
+        "Network Technician, Junior Network Engineer, Network Support Specialist",
+        "https://www.globalknowledge.com/en-eg/certifications/certification-training/cisco/cisco-design/cisco-ccda",
+        "https://www.techtarget.com/searchnetworking/definition/Cisco-Certified-Internetwork-Expert",
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/exams-and-training.html#tabs-35d568e0ff-item-4bd7dc8124-tab"
+    ],
+    "Data Scientist":[
+        "Those looking to become data scientists should take courses that involve data analyzation and collection. Statistics and mathematics such as linear algebra and calculus should all be skills by the time the student enters college. AP Statistics, Calculus BC or AB, and AP Computer Science are recommended courses for this pathway.",
+        "Students with interest in becoming data scientists should consider joining coding competitions, mathematical and statistical clubs, and hackathons. Attending the Microsoft Imagine Cup and machine learning workshops would also help in boosting understanding in concepts such as AI and machine learning.",
+        "Junior Data Scientist, Junior Data Analyst, Junior Data Engineer",
+        "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-scientist/?practice-assessment-type=certification",
+        "https://www.sas.com/en_us/certification/credentials/advanced-analytics/data-scientist.html",
+        "https://www.ibm.com/training/badge/data-science-professional-certificate"
+    ],
+    "Environmental Scientist":[
+        "If available, high school students should prioritize advanced science with a basis in mathematics and statistics. Take courses such as AP Environmental Science which is directly related to the field, and other AP science courses for a solid foundation.",
+        "Students should primarily focus on volunteering, including recycling initiatives, and habitat restoration clubs. Starting their own environmental clubs or performing individual research would also be a great option to expand their own knowledge and take initiative in environmental science.",
+        "Environmental Technician, Environmental Consultant, Conservation Specialist",
+        "https://www.nrep.org/certifications/certified-environmental-scientist-ces",
+        "https://www.nrep.org/certifications/associate-environmental-professional-aep",
+        "https://www.fscj.edu/academics/programs/certs/6022"
+    ],
+    "Mechanical Engineer":[
+        "High school students should prioritize advanced mathematics such as AP Calculus classes and have a strong basis in Algebra. The class AP Physics C, Mechanics should be taken within the students four years. Computer skills such as CAD are necessary so classes that specialize in these software or experiences should be considered.",
+        "Students are recommended to join robotics teams (such as FIRST tech challenge) and 3D-printing  and automotive clubs, in order to develop skills in design thinking and the engineering design process. Personal projects and DIY projects would also be important in showing students how they can turn their ideas into reality.",
+        "Junior Mechanical Engineer, Design Engineer, Manufacturing Engineer",
+        "https://www.prepfe.com/eit-ei-certification",
+        "https://labor.maryland.gov/license/pe/peexampe.shtml",
+        "https://www.sme.org/training/technical-certification/certified-manufacturing-engineer-cmfge-certification/"
+    ],
+    "Statistician":[
+        "High school students should prioritize math, computer science, and social, behavioral, and natural science courses. These include courses Calculus (AP Calculus) and Algebra, particularly Linear Algebra.",
+        "In order to become a statistician, students are encouraged to join internships and research opportunities, including competitions for data analysis hosted by Kaggle and DrivenData. Entering competitions and hackathons could also be beneficial in order to gain experience in using and analyzing statistical data.",
+        "Data Analyst, Research Scientist I, Applied Research Mathematician",
+        "https://stattrak.amstat.org/2014/05/01/gstat/",
+        "https://online.stat.psu.edu/statprogram/ethics/accreditation",
+        "https://www.sas.com/en_us/certification.html"
+    ],
+    "Actuary":[
+        "High school students are advised to take college preparatory (AP) classes, and should take at least one math class every year, especially AP Calculus and AP Statistics. In order to develop technology and data skills, they should also focus on data science and computer science courses (ex. AP Computer Science).",
+        "In order to develop soft skills and leadership roles, students are encouraged to take leadership roles in clubs and mentor other students. Joining Actuarial Science Clubs in order to develop skills in networking and computer science.",
+        "Actuarial Analyst, Actuarial Associate, Actuarial Student",
+        "https://www.terry.uga.edu/certificates/actuarial-science/",
+        "https://www.soa.org/education/exam-schedule/",
+        "https://www.casact.org/exams-admissions/exams"
+    ],
+    "Software developer":[
+        "Students should focus primarily on math and science, and have a solid foundation of skills in computer science and programming. They should take advanced math courses such as AP Calculus to be able to understand fundamental concepts in software, while advanced computer science courses such as AP Computer Science A would be important in understanding object-oriented programming. Science classes including AP Physics would also be beneficial in learning about the interactions between hardware and software.",
+        "Students considering to become a software developer should participate in hackathons and coding clubs in order to gain additional programming experience, while creating personal projects on GitHub would allow students to gain experience in how to use software tools.",
+        "Junior Software Engineer, Associate Software Engineer, Software Engineer 1",
+        "https://aws.amazon.com/certification/certified-developer-associate/",
+        "https://learn.microsoft.com/en-us/credentials/certifications/azure-developer/?practice-assessment-type=certification",
+        "https://www.cncf.io/training/certification/ckad/"
+    ], 
+    "Epidemiologist":[
+        "Should should primarily focus on taking science courses every year through their high school education. Some of these courses include Biology, Physics, Chemistry, and Public Health, and students should also focus on advanced math such as AP Statistics.",
+        "For most students considering epidemiology, practical experience is generally highly recommended. This could be through internships, volunteer work, or being an assistant for research. Opportunities such as joining programs at Centers for Disease Control and Prevention (CDC) are also highly beneficial for aspiring epidemiologists.",
+        "Research Associate, Data Analyst, Program Analyst",
+        "https://www.nbphe.org/certified-in-public-health/",
+        "https://www.theabpm.org/",
+        "https://www.socra.org/certification/certification-program/program-overview/"
+    ],
+    "Physicist":[
+        "In addition to doing well in physics and math classes, students should try to succeed in all of their classes. They are highly encouraged to take AP science and math courses including AP Physics, Chemistry, Calculus, and even Computer Science.",
+        "Students are encouraged to participate in mainly physics extracurricular activities, including Physics Olympiads (including USAPhO, Physics Bowl), Science Olympiad, and Robotics Teams. These activities would display traits of teamwork and cooperation.",
+        "Medical Physicist, Health Physicist, Photonics Engineer",
+        "https://www.iop.org/membership/professional-registration/chartered-physicist",
+        "https://www.aahp-abhp.org/certification/",
+        "https://medschool.vanderbilt.edu/medical-physics/dmp/"
+    ]
+}

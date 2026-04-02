@@ -15,7 +15,9 @@ def quiz():
 
 with open("descriptions.json", "r") as file:
     desc = json.load(file)
-
+with open("pathways.json", "r") as file:
+    pathw = json.load(file)
+    
 @app.route("/result/", methods=['POST', 'GET']) 
 def res():
     print("Req skills: "+request.form['skills'])
@@ -27,8 +29,8 @@ def res():
         for indx,i in enumerate(jobs_rank):
             if indx < 6: final[i]=desc[i]
             else: break
-        return render_template('results.html', res=final)
-    else: return render_template('results.html', res="hello")
+        return render_template('results.html', res=final, path=pathw)
+    else: return render_template('results.html', res="hello", path="none")
 
 @app.route("/info/")
 def info():
